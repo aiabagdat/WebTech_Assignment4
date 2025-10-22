@@ -1,0 +1,101 @@
+cat > about.html <<'HTML'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About — Sweet Dreams</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Sweet Dreams</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p id="intro">
+      Welcome to <b>Sweet Dreams</b> — a cozy place where love for desserts lives.
+      We believe every cake tells a story: birthdays, weddings, family dinners, or just a sweet moment of joy.
+      Our mission is to share beautiful recipes and inspire you to bake with love.
+    </p>
+
+    <!-- Main portrait (moved from inline style to class) -->
+    <img src="images/photo_2025-10-22 14.48.07.jpeg" alt="Korean girl baking" class="round-photo">
+
+    <!-- Profile Card (Part D) -->
+    <section class="profile-section" aria-label="Profile">
+      <h2>Meet the Baker</h2>
+      <div class="profile-card" id="aisulu-profile">
+        <img src="images/Korean_Girl_Baking!.jpg" alt="Aisulu" class="profile-photo">
+        <h3>Aisulu Azimkhan</h3>
+        <p class="small">Owner & Baker at Sweet Dreams — I create cakes, teach baking classes, and share my favorite recipes.</p>
+      </div>
+    </section>
+
+    <p class="follow">
+      Follow us on Instagram 👉
+      <a href="https://www.instagram.com/aia.azimkhan?igsh=MXhqa3F4dzJza2FxbA==" target="_blank" rel="noopener noreferrer" class="highlight">
+         @aia.azimkhan
+      </a>
+    </p>
+  </section>
+
+  <!-- Float & Clear Example -->
+  <section class="clearfix two-column">
+    <div class="column">
+      <h2>Our Mission</h2>
+      <p>To create sweet memories with every bite of our cakes and desserts.</p>
+    </div>
+    <div class="column">
+      <h2>Our Vision</h2>
+      <p>To become the go-to place for cakes and treats in the city.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Наша философия вкуса</h2>
+    <p class="serif left-align">
+      Классические рецепты с современным акцентом.  
+      Мы верим, что традиции — это основа, которая всегда вдохновляет.
+    </p>
+    <p class="sans center-align">
+      Мы стремимся к лёгкости и гармонии.  
+      Нежные муссы и воздушные пирожные украшают любой день.
+    </p>
+    <p class="mono justify-align">
+      Наши десерты создаются с точностью, как в науке.  
+      Каждый слой, каждая деталь имеет значение, и в итоге рождается совершенство.
+    </p>
+  </section>
+
+  <section>
+    <h2>🎯 Guess the Number (1–100)</h2>
+    <button id="guessInitBtn" class="btn">Start Game</button>
+  
+    <div id="guessSection" style="display:none; margin-top:15px;">
+      <input type="number" id="guessInput" min="1" max="100" placeholder="Enter your guess">
+      <button onclick="submitGuess()">Guess</button>
+      <button onclick="resetGuessGame()">Reset Game</button>
+      <p id="guessMessage">Press "Start Game" to begin.</p>
+      <p id="guessAttempts">Attempts: 0</p>
+    </div>
+  </section>
+  
+  
+  <footer>
+    <p>© 2025 Sweet Dreams. Made with love by Aisulu ❤️</p>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
+HTML
